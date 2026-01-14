@@ -1,0 +1,6 @@
+- [x] Check if Git is installed
+- [x] Initialize Git repository
+- [x] Add remote origin
+- [x] Add files to staging
+- [x] Commit changes
+- [x] Push to GitHub
